@@ -1,1 +1,1 @@
-Welcome to the Journeys Wiki!``````
+Welcome to Journeys Wiki!``````
