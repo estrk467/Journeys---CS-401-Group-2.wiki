@@ -2,5 +2,3 @@
 
 2. State of System
 
-
-3. [sample to do wheorijetn ](https://drive.google.com/file/d/1jOjMGxPlhk8I4IayFHpxRPh4WYU2tNc9/view?usp=sharing)
